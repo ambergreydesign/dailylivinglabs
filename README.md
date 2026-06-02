@@ -1,65 +1,48 @@
-# Dayli AI
+# Daily Living Labs + Dayli AI
 
-A web app connecting people with disabilities to practical daily living solutions.
+A community research platform connecting people facing accessibility and caregiving challenges to real solutions — built on the insight that most people do not need to think outside the box, they just need to know the box exists.
 
-## Getting Started (New to this project?)
+**Live product:** [dailylivinglabs.com](https://dailylivinglabs.com)
+**Case study:** [amber.design/dayli-case-study](https://amber.design/dayli-case-study.html)
 
-### 1. Clone the repo
-```bash
-git clone https://github.com/dayliai/monorepo.git
-cd monorepo
-```
+---
 
-### 2. Run the setup script
-```bash
-bash scripts/setup.sh
-```
-This checks your machine for everything it needs (Node.js, pnpm, dependencies, credentials, git identity) and walks you through fixing anything that's missing.
+## My Role
 
-### 3. Need more detail?
-Open the visual setup guide in your browser for step-by-step explanations:
-```bash
-open Ideation/setup-guide.html
-```
+I joined as the **sole designer** across UX, AI systems, and DevOps — working from early ideation through shipping.
 
-### 4. Start building
-Open Claude Code in this directory and type:
-```
-/setup
-```
-Claude will check your machine step by step and walk you through fixing anything that's missing. No technical knowledge needed — just follow the prompts.
+### What I Built
 
-**For the landing page:**
-```
-pnpm dev:landing   # localhost:3000
-```
+**Conversational Development System**
+Designed and implemented a workflow allowing non-technical teammates to ship changes through plain-language requests — from idea to live in under two minutes. Built on Claude Code, GitHub, Vercel, and Figma.
+→ See `.claude/` and `Ideation/` in this repo
 
-**For the web app:**
-```
-pnpm dev:web       # localhost:3001
-```
+**Socratic Dialogue Agent**
+Designed conversational flows replacing clinical intake forms — gathering user context through natural, empathetic dialogue instead of questionnaires.
 
-**To deploy changes:**
-```bash
-git add --all && git commit -m "your message" && git push
-```
-Vercel auto-deploys from GitHub within 30 seconds.
+**Custom AI Tools**
+Configured a public-facing Research Analyst GPT and an internal Dayli Dev GPT as a living knowledge repository for the team.
 
-## Structure
+**WCAG 2.2 AA Accessibility Audit and Implementation**
+Audited the full product (landing + web app), fixed 40+ findings across 20 files, and shipped two PRs bringing the product to AA conformance.
+→ See `amber/wcag-web-app` and `amber/wcag-landing-fast-follow`
 
-```
-dayli/
-  apps/landing/     Daily Living Labs public page
-  apps/web/         Main Dayli AI application (11 screens)
-  packages/ui/      Shared design tokens (colors, fonts)
-  packages/supabase/ Supabase client, types, AI prompts
-  supabase/         Database migrations + Edge Functions
-  scripts/          Setup and utility scripts
-  Ideation/         Prototypes and design explorations
-```
+**Accessibility Reviewer Agent**
+Built a custom read-only AI subagent specialized for auditing the Dayli codebase against WCAG 2.2 AA — spawnable via slash command by any teammate.
+→ See `amber/a11y-reviewer-agent`
 
-## How We Work
+**Developer Onboarding Prototype**
+Created a standalone HTML tutorial teaching new team members how to work with the accessibility agent.
+→ See `amber/a11y-tutorial-prototype`
 
-This project uses **Claude Code** as the development engine. There are two dedicated chats — one for each app. Describe changes in plain language, Claude edits the code, you push to git, Vercel deploys.
+---
 
-See `CLAUDE.md` for project rules and `Ideation/video-transcript-dev-system.md` for a full walkthrough of the system.
+## Tech Stack
+
+Next.js · React · Vite · Tailwind CSS · Supabase · Claude Code · Vercel · Figma MCP · TypeScript
+
+---
+
+## About Me
+
+I am a UX Researcher and Interaction Systems Thinker. Portfolio at [amber.design](https://amber.design)
